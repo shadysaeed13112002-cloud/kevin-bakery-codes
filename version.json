@@ -1,0 +1,29 @@
+{
+ "version": "aaa70d1f7043",
+ "fields": {
+  "title.txt": {
+   "h": "bfcf48307970",
+   "at": 0
+  },
+  "slug.txt": {
+   "h": "1bc04b5291c2",
+   "at": 0
+  },
+  "description.txt": {
+   "h": "8bdf52d9cc3c",
+   "at": 0
+  },
+  "header.html": {
+   "h": "6c6ff782c921",
+   "at": 0
+  },
+  "body.html": {
+   "h": "763c1be8bf57",
+   "at": 0
+  },
+  "footer.html": {
+   "h": "a1f8aea1410e",
+   "at": 0
+  }
+ }
+}
